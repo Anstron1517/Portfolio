@@ -1,0 +1,212 @@
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"poppins",sans-serif;
+    scroll-behavior:smooth;
+  }
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex; 
+      background-color: #0f172a; /* Dark navy */
+      color: #94a3b8; /* Soft gray */
+      line-height: 1.6;
+    }
+
+   
+    .sidebar {
+      position: fixed;
+      top:0;
+      left:0;
+      min-height: 100vh;
+      background-color: #0f172a;
+      flex-shrink: 0; 
+      width: 230px;
+      background: #1e293b;
+      padding-top: 20px;
+      box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+    }
+    .sidebar h2 {
+      padding: 12px 20px;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      text-align: left;
+      font-family: 'Lora', serif;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar li {
+      margin: 8px 0;
+    }
+    .sidebar ul li a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+   }
+   .sidebar ul li a:hover {
+      color: #0f172a;
+   }
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      font-weight: bold;
+    }
+    .sidebar a:hover {
+      background-color: #a78bfa97;
+       border-radius: 5rem;
+    }
+    
+    .main-content {
+      margin-left: 220px;  
+      margin-right: 5px; 
+      padding: 20px;
+      display: block;    
+    }
+
+    .content-wrapper {
+      max-width: 900px;  
+      width: 100%;
+    }
+
+    
+    .hero-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .hero-image img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    section {
+     background: #1e293b;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-family: 'Lora', serif;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h3 {
+  color: #f1f5f9;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.hamburger {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 24px;
+  background: transparent;
+  border: none;
+  color: #f1f5f9;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 1101;
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.active {
+    transform: translateX(0);
+  }
+  .main-content {
+    margin-left: 0;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+
+
+.project {
+  padding: 20px;
+  margin: 20px 0;
+  background: #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project:hover {
+   transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(167, 139, 250, 0.5);
+
+}
+.project h3 {
+  color: #38bdf8;
+}
+
+.project a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.project a:hover {
+  color: #a78bfa;
+}
+.resume {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .resume-btn {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(90deg, #38bdf8, #a78bfa);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .resume-btn:hover {
+   transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(167, 139, 250, 0.5);
+  }
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  margin-top: 40px;
+  border-radius: 12px;
+  color: #94a3b8;
+}
